@@ -18,7 +18,8 @@ when in reality their actions are being logged and their access is limited.
 
 ## Dependencies
 
-- `SSHD 4.4`<=
+- `SSHD` <= 4.4
+- `Bash` <= 4.4
 
 ## Installation
 
@@ -171,12 +172,13 @@ This layered approach ensures:
 2. **BullSH** provides deception and additional logging
 3. **Both** maintain immutable audit trails
 
-## Roadmap & Future Features
+## To-Do
 
-- [ ] **Redirect attackers to another system**: Implement functionality to redirect attacker connections to a decoy system
+[ ] **Redirect attackers to another system**: Implement functionality to redirect attacker connections to a decoy system
 
 ## Security Considerations
 
+W.I.P.
 - BullSH is a **honeypot**, not a true jail—determined attackers could escape despite best efforts
 - Doesn't prevent initial SSH access; assumes attacker has valid credentials
 - Attacks unrelated to SSH are unaffected.
